@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Broken Vase - A Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #0d1426 100%);
+            color: #e0e0e0;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        header {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, rgba(100, 50, 100, 0.1) 0%, transparent 70%);
+            z-index: 0;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        h1 {
+            font-size: 5rem;
+            font-weight: 300;
+            letter-spacing: 0.15em;
+            margin-bottom: 1rem;
+            color: #ffffff;
+            text-shadow: 0 0 30px rgba(147, 51, 234, 0.3);
+            animation: glitch 4s infinite;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: #9333ea;
+            letter-spacing: 0.1em;
+            font-style: italic;
+            margin-bottom: 2rem;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 3rem;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+            color: #9333ea;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes glitch {
+            0%, 100% { text-shadow: 0 0 30px rgba(147, 51, 234, 0.3); }
+            50% { text-shadow: 0 0 50px rgba(147, 51, 234, 0.6); }
+        }
+
+        main {
+            position: relative;
+            z-index: 1;
+        }
+
+        .section {
+            padding: 6rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .story-section {
+            background: rgba(15, 23, 42, 0.6);
+            border-left: 4px solid #9333ea;
+            padding: 3rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+            backdrop-filter: blur(10px);
+            box-shadow: -5px 5px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .story-section h2 {
+            color: #9333ea;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.05em;
+        }
+
+        .story-section p {
+            font-size: 1.1rem;
+            line-height: 2;
+            color: #d0d0d0;
+        }
+
+        .twist-highlight {
+            background: rgba(147, 51, 234, 0.1);
+            padding: 1.5rem;
+            border-radius: 4px;
+            margin-top: 2rem;
+            border: 2px solid #9333ea;
+            font-style: italic;
+        }
+
+        .vase-icon {
+            position: fixed;
+            top: 2rem;
+            right: 2rem;
+            font-size: 3rem;
+            opacity: 0.3;
+            animation: float 6s ease-in-out infinite;
+            z-index: 10;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .fade-section {
+            opacity: 0;
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            color: #666;
+            border-top: 1px solid rgba(147, 51, 234, 0.2);
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .story-section {
+                padding: 2rem;
+            }
+
+            .vase-icon {
+                font-size: 2rem;
+                top: 1rem;
+                right: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="vase-icon">🏺</div>
+
+    <header>
+        <div class="header-content">
+            <h1>BROKEN VASE</h1>
+            <p class="subtitle">A Tale of Disappearance & Delusion</p>
+            <p style="color: #9333ea; margin-top: 2rem;">Nothing is as it seems.</p>
+        </div>
+        <div class="scroll-indicator">⬇ Scroll</div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="story-section fade-section">
+                <h2>The Beginning</h2>
+                <p>
+                    There once was a boy who went outside with his family. He met his friends—a happy coincidence he thought. 
+                    But things weren't really supposed to be happy afterwards.
+                </p>
+                <p style="margin-top: 1.5rem;">
+                    During their journey home, on the train platform, something impossible happened. His father, mother, and sister suddenly disappeared. 
+                    Confusion consumed him. He thought they had boarded the train, so he rushed to join them. But when he looked inside, only his father was there. 
+                    Where were his mother and sister?
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="story-section fade-section">
+                <h2>The Search</h2>
+                <p>
+                    He and his father searched frantically. They found them in a shop, buying cheap plastic jewelry. 
+                    Their train had gone. The father wasn't angry—which confused the boy even more.
+                </p>
+                <p style="margin-top: 1.5rem;">
+                    They continued to several places, then returned to the station for another train. But at the platform, 
+                    his father vanished again. His mother remained with him, his sister once more missing. 
+                </p>
+                <p style="margin-top: 1.5rem;">
+                    His mother asked him to wait while she attended to something urgent. The boy refused to be separated. 
+                    He knew something was wrong. So he let her go and secretly followed her.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="story-section fade-section">
+                <h2>The Truth</h2>
+                <p>
+                    What he discovered shattered his world. His mother was cheating on his father. 
+                    A gun lay nearby. In a moment of rage and despair, he used it.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="story-section fade-section">
+                <div class="twist-highlight">
+                    <h2 style="color: #ff6b6b; margin-top: 0;">The Twist</h2>
+                    <p>
+                        The police came. But here's what they found: the mother was the only one dead. 
+                        Not from the bullet—she had fallen and broken her neck on the ground. 
+                        The boy's bullets were nowhere to be found. After forensic tests, it became clear: 
+                        he had never even shot the gun at all.
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        They brought guard dogs to investigate, to find some trace of truth. But they discovered nothing—
+                        only a kindergarten book lying on the ground. 
+                    </p>
+                    <p style="margin-top: 1rem; color: #b0b0b0;">
+                        <em>Was any of it real?</em>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>A Story of Lost Moments & Broken Truths</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">© 2026 - The Broken Vase</p>
+    </footer>
+
+    <script>
+        // Fade-in animation on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-section').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
